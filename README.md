@@ -1,1 +1,4 @@
 # LAB3
+1) We can't rely on CPU execution time to measure algorithm efficiency because it varies with hardware, complier, operating system and even data patterns. Small system or workload changes can cause large timing differences due to caching, scheduling and multitasking effects. CPU time reflects  performance on a specific setup. not the algotithm itself. So Big O complexity is a more consistent measure of efficiency across different systems.
+2) 3 operations, first sum = 0 assigns 0 to sum, then sum + 5 performs the addition finally sum = result, assigns the result bact to sum O(1) constant time.
+3) a)Loop runs n times and each iteration performs a constant amount of work. O(n) b) Inner loop runs n times and each iteration of the outer loop = n x n= n^2 iterations. O(n^2) c) Each iteration divides by 2 so the number of iterations is proportional to log(n). O(log n)
